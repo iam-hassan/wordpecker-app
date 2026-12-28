@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@baturyilmaz](https://github.com/baturyilmaz) in [baturyilmaz/wordpecker-app](https://github.com/baturyilmaz/wordpecker-app).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # WordPecker App
 
 **Every word has a story.**
